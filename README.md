@@ -71,5 +71,5 @@ Visit interactive docs at: `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/d
 ---
 
 ## 👤 Author
-**Amit** - Senior Full-Stack & Automation Architect  
+**Amit Sharma** - Senior Full-Stack & Automation Architect  
 * GitHub: [@parashar3126](https://github.com/parashar3126)
