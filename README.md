@@ -22,47 +22,54 @@ flowchart LR
     E --> F[Gemini Flash LLM Healer]
     F --> G
     G --> H[Structured JSON Result]
+```
 
-✨ Key Features
-Asynchronous Network Engine: Built on httpx and asyncio with connection pooling, exponential backoff, and dynamic retry handling.
+---
 
-Autonomous Self-Healing Layer: Automatically falls back to LLM-driven semantic extraction when deterministic parsing fails due to DOM drift.
+## ✨ Key Features
 
-Strict Schema Enforcement: Validates and normalizes all incoming and outgoing payloads via Pydantic v2 schemas.
+* **Asynchronous Network Engine**: Built on `httpx` and `asyncio` with connection pooling, exponential backoff, and dynamic retry handling.
+* **Autonomous Self-Healing Layer**: Automatically falls back to LLM-driven semantic extraction when deterministic parsing fails due to DOM drift.
+* **Strict Schema Enforcement**: Validates and normalizes all incoming and outgoing payloads via Pydantic v2 schemas.
+* **Structured JSON Logging**: Zero unformatted print calls; fully integrated with `structlog` for production observability.
+* **Test-Driven Architecture**: Fully mocked unit and integration test suite with automated GitHub Actions CI/CD workflows.
 
-Structured JSON Logging: Zero unformatted print calls; fully integrated with structlog for production observability.
+---
 
-Test-Driven Architecture: Fully mocked unit and integration test suite with automated GitHub Actions CI/CD workflows.
+## 🛠️ Tech Stack
 
-🛠️ Tech Stack
-Core Engine: Python 3.11+, AsyncIO, HTTPX, BeautifulSoup4
+* **Core Engine:** Python 3.11+, AsyncIO, HTTPX, BeautifulSoup4
+* **API Gateway:** FastAPI, Uvicorn
+* **AI / LLM Fallback:** Google GenAI SDK (Gemini 2.5 Flash)
+* **Validation & Settings:** Pydantic v2, Pydantic-Settings
+* **Testing & Tooling:** Pytest, Pytest-Asyncio, GitHub Actions CI
 
-API Gateway: FastAPI, Uvicorn
+---
 
-AI / LLM Fallback: Google GenAI SDK (Gemini 2.5 Flash)
+## ⚡ Quickstart
 
-Validation & Settings: Pydantic v2, Pydantic-Settings
-
-Testing & Tooling: Pytest, Pytest-Asyncio, GitHub Actions CI
-
-⚡ Quickstart
-1. Clone & Setup
-
-git clone [https://github.com/parashar3126/resilient-ingest-ai.git](https://github.com/parashar3126/resilient-ingest-ai.git)
+### 1. Clone & Setup
+```bash
+git clone https://github.com/parashar3126/resilient-ingest-ai.git
 cd resilient-ingest-ai
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
 
-2. Run Tests
+### 2. Run Tests
+```bash
 python -m pytest
+```
 
-3. Start REST Server
+### 3. Start REST Server
+```bash
 uvicorn src.api.main:app --reload
+```
+Visit interactive docs at: `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)`
 
-Visit interactive docs at: http://127.0.0.1:8000/docs
+---
 
-👤 Author
-Amit - Senior Full-Stack & Automation Architect
-
-GitHub: @parashar3126
+## 👤 Author
+**Amit** - Senior Full-Stack & Automation Architect  
+* GitHub: [@parashar3126](https://github.com/parashar3126)
